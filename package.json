@@ -62,7 +62,7 @@
   "devDependencies": {
     "broccoli": "^0.16.3",
     "coveralls": "*",
-    "glob": "5.0.10",
+    "glob": "14.0.6",
     "image-diff": "^1.2.0",
     "istanbul": "*",
     "jshint": "^2.8.0",
